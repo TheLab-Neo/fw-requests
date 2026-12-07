@@ -1,0 +1,12 @@
+name: CI-TestChange-Again
+on:
+  pull_request: 
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  print:
+    runs-on: [self-hosted, linux]
+    steps:
+      - name: echo
+        run: "echo \"Testing actions on 7th Dec\""
