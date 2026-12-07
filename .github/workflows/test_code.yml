@@ -1,7 +1,7 @@
 name: CI-TestChange-Again
 on:
-  push:
-    branches: [feature]
+  pull_request: 
+    branches: [main]
 permissions:
   contents: read
 jobs:
@@ -10,4 +10,3 @@ jobs:
     steps:
       - name: echo
         run: "echo \"Testing actions on 7th Dec\""
- 
