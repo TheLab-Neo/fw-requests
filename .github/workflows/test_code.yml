@@ -1,0 +1,13 @@
+name: CI
+on:
+  push:
+    branches: [feature]
+permissions:
+  contents: read
+jobs:
+  print:
+    runs-on: [self-hosted, linux]
+    steps:
+      - name: echo
+        run: "echo \"Testing actions on 7th Dec\""
+ 
