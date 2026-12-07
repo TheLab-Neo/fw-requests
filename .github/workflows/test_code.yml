@@ -1,4 +1,4 @@
-name: CI
+name: CI-TestChange
 on:
   push:
     branches: [feature]
