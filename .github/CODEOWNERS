@@ -1,0 +1,4 @@
+# Each application team owns only its own folder. Everything else: firewall team.
+*                  @TheLab-Neo/firewall-team
+/apps/app-demo/    @TheLab-Neo/app-team-demo
+/.github/          @TheLab-Neo/automation-team

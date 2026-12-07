@@ -1,0 +1,5 @@
+---
+app_id: app-demo
+name: Demo application (lab)
+owners:
+  - app-team-demo
